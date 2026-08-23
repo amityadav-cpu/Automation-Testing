@@ -1,0 +1,16 @@
+package SeleniumProgramSec5;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.firefox.FirefoxDriver;
+
+public class Script1 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+		WebDriver d=new FirefoxDriver();
+		d.get("https://demo.guru99.com/test/newtours/");
+
+	}
+
+}
